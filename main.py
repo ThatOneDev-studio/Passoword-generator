@@ -8,4 +8,4 @@ print("Simple Password Generator")
 length = int(input("Enter password length: "))
 
 password = generate_password(length)
-print(f"Your password is: {password + "!"}")
+print(f"Your password is: {password}")
